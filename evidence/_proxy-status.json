@@ -1,0 +1,135 @@
+{
+  "enabled": true,
+  "port": 34843,
+  "caBundlePath": "/root/.ccr/ca-bundle.crt",
+  "hasSystemCa": true,
+  "noProxy": "localhost,127.0.0.1,::1,127.0.0.0/8,0.0.0.0/8,::,169.254.0.0/16,api.anthropic.com,api-staging.anthropic.com,api-pr-preview.anthropic.com,mcp-proxy.anthropic.com,mcp-proxy-staging.anthropic.com,registry.npmjs.org,jsr.io,npm.jsr.io,pypi.org,files.pythonhosted.org,index.crates.io,proxy.golang.org,host.docker.internal,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,100.64.0.0/10,.svc.cluster.local,*.svc.cluster.local",
+  "selective": false,
+  "standalone": false,
+  "toolScoped": false,
+  "installedProxyPreconfiguredClis": [],
+  "javaTrustStorePath": "/root/.ccr/java-truststore.p12",
+  "readmePath": "/root/.ccr/README.md",
+  "gitConfigInjection": true,
+  "gitSshRewrite": true,
+  "recentRelayFailures": [
+    {
+      "ts": "2026-08-27T11:05:33.686Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "redirector.gvt1.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:05:33.920Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "example.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:05:56.396Z",
+      "kind": "not_connect",
+      "detail": "non-CONNECT request: GET http://clients2.google.com"
+    },
+    {
+      "ts": "2026-08-27T11:05:56.656Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "redirector.gvt1.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:05:56.668Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "www.google.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:05:56.691Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "www.google.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:05:56.809Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "example.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:05:57.208Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "console.cloud.google.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:00.350Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "marketplace.microsoft.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:00.645Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "aws.amazon.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:00.924Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "www.salesforce.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:01.188Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "store.servicenow.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:01.973Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "marketplace.atlassian.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:02.252Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "n8n.io:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:02.535Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "zapier.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:02.911Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "www.make.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:03.254Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "www.g2.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:03.583Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "www.capterra.com:443"
+    },
+    {
+      "ts": "2026-08-27T11:06:03.795Z",
+      "kind": "not_connect",
+      "detail": "non-CONNECT request: GET http://connectivitycheck.gstatic.com"
+    },
+    {
+      "ts": "2026-08-27T11:06:36.861Z",
+      "kind": "connect_rejected",
+      "detail": "gateway answered 403 to CONNECT (policy denial or upstream failure)",
+      "host": "redirector.gvt1.com:443"
+    }
+  ]
+}
