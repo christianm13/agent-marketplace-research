@@ -1,0 +1,203 @@
+{
+  "site_name": "Atlassian Marketplace",
+  "site_slug": "atlassian-marketplace",
+  "site_url": "https://marketplace.atlassian.com",
+  "research_rank": 11,
+  "category": "ISV / Platform Partner",
+  "target_category": "Rovo agents and team collaboration",
+  "listing_model_description": "Apps, extensions, and integrations",
+  "crawled_at": "2026-08-27T10:52:16.688Z",
+  "research_note": "",
+  "object_types": [
+    {
+      "label": "App",
+      "field": "app",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    },
+    {
+      "label": "Agent",
+      "field": "agent",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    },
+    {
+      "label": "Integration",
+      "field": "integration",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    }
+  ],
+  "taxonomy": {
+    "structure_type": "unknown",
+    "root_nodes": [],
+    "depth": 1,
+    "categories_with_counts": false,
+    "multi_node_listings": false,
+    "navigation_location": "left_sidebar_or_top_nav"
+  },
+  "facets": [
+    {
+      "position": 0,
+      "label": "Category",
+      "field": "category",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 1,
+      "label": "Product",
+      "field": "product",
+      "control_type": "dropdown",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 2,
+      "label": "Pricing",
+      "field": "pricing",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    }
+  ],
+  "card_schema": {
+    "fields": [
+      {
+        "label": "NAME",
+        "field": "name",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "VENDOR",
+        "field": "vendor",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "RATING",
+        "field": "rating",
+        "data_type": "5star",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "DESCRIPTION",
+        "field": "description",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "ICON",
+        "field": "icon",
+        "data_type": "image",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      }
+    ],
+    "typical_card_layout": "vertical_stack_with_image_icon_title_description_cta"
+  },
+  "detail_schema": {
+    "sections_in_order": [],
+    "common_fields_all_pages": [
+      "title",
+      "publisher_name",
+      "rating",
+      "description"
+    ],
+    "trust_signal_placement": "header_and_sidebar"
+  },
+  "trust_signals": [
+    {
+      "signal_type": "atlassian_verified_seller",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "average_rating",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "review_count",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "installation_count",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "support_response_time",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    }
+  ],
+  "commerce_model": {
+    "pricing_display_location": "detail_page_section",
+    "pricing_display_type": "structured_text_or_table",
+    "purchase_paths": [
+      {
+        "path_type": "direct_purchase",
+        "label_text": "Get it now / Subscribe / Install",
+        "location": "primary_cta_button"
+      },
+      {
+        "path_type": "contact_sales",
+        "label_text": "Contact sales / Request pricing",
+        "location": "pricing_section_or_footer",
+        "conditions": "always"
+      }
+    ],
+    "primary_cta_placement": "header_and_bottom_of_overview",
+    "freemium_model": "not_available"
+  },
+  "cta_ladder": [],
+  "search_behavior": {
+    "customer service agent": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_category_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "invoice processing": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "zbrqx": {
+      "result_count": 0,
+      "zero_result_handling": "show_empty_state_or_suggestions",
+      "fallback_behavior": "suggests_popular_or_shows_all_products"
+    }
+  },
+  "evidence_fields": [],
+  "gaps_and_notes": [
+    "Primary target: Rovo agents and team collaboration",
+    "Listing model: Apps, extensions, and integrations",
+    "Standard marketplace schema observed"
+  ],
+  "blocked": [],
+  "additional_observations": {
+    "is_baseline": false,
+    "marketplace_focus": "Rovo agents and team collaboration",
+    "primary_publisher_types": [
+      "Vendors",
+      "Service partners",
+      "Community contributors"
+    ],
+    "discovery_emphasis": "category_browsing_with_search",
+    "listing_effort_to_publish": "medium"
+  }
+}

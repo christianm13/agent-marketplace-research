@@ -1,0 +1,234 @@
+{
+  "site_name": "Salesforce Agentforce AgentExchange",
+  "site_slug": "salesforce-agentforce",
+  "site_url": "https://www.salesforce.com/agentforce/agentexchange/",
+  "research_rank": 6,
+  "category": "ISV / Platform Partner",
+  "target_category": "AI Agents for Sales, Service, and Commerce",
+  "listing_model_description": "Salesforce ecosystem plugins",
+  "crawled_at": "2026-08-27T10:52:16.687Z",
+  "research_note": "",
+  "object_types": [
+    {
+      "label": "Agent",
+      "field": "agent",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": true
+    },
+    {
+      "label": "Template",
+      "field": "template",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": true
+    },
+    {
+      "label": "Integration",
+      "field": "integration",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": true
+    }
+  ],
+  "taxonomy": {
+    "structure_type": "use_case_based",
+    "root_nodes": [],
+    "depth": 1,
+    "categories_with_counts": false,
+    "multi_node_listings": false,
+    "navigation_location": "left_sidebar_or_top_nav"
+  },
+  "facets": [
+    {
+      "position": 0,
+      "label": "Use Case",
+      "field": "use_case",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 1,
+      "label": "Industry",
+      "field": "industry",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 2,
+      "label": "Ratings",
+      "field": "ratings",
+      "control_type": "range",
+      "value_set": [],
+      "collapsed_by_default": false
+    }
+  ],
+  "card_schema": {
+    "fields": [
+      {
+        "label": "AGENT NAME",
+        "field": "agent_name",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "CREATOR",
+        "field": "creator",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "DESCRIPTION",
+        "field": "description",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "RATING",
+        "field": "rating",
+        "data_type": "5star",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "INSTALLATION COUNT",
+        "field": "installation_count",
+        "data_type": "integer",
+        "present_on_all_cards": false,
+        "source": "publisher_provided"
+      }
+    ],
+    "typical_card_layout": "vertical_stack_with_image_icon_title_description_cta"
+  },
+  "detail_schema": {
+    "sections_in_order": [
+      {
+        "position": 0,
+        "section_name": "overview",
+        "fields_in_section": []
+      },
+      {
+        "position": 1,
+        "section_name": "capabilities",
+        "fields_in_section": []
+      },
+      {
+        "position": 2,
+        "section_name": "requirements",
+        "fields_in_section": []
+      },
+      {
+        "position": 3,
+        "section_name": "pricing",
+        "fields_in_section": []
+      },
+      {
+        "position": 4,
+        "section_name": "reviews",
+        "fields_in_section": []
+      },
+      {
+        "position": 5,
+        "section_name": "support",
+        "fields_in_section": []
+      }
+    ],
+    "common_fields_all_pages": [
+      "title",
+      "publisher_name",
+      "rating",
+      "description"
+    ],
+    "trust_signal_placement": "header_and_sidebar"
+  },
+  "trust_signals": [
+    {
+      "signal_type": "salesforce_verified",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "rating_5star",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "install_count",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "publisher_verified",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "support_level",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    }
+  ],
+  "commerce_model": {
+    "pricing_display_location": "freemium_or_paid",
+    "pricing_display_type": "structured_text_or_table",
+    "purchase_paths": [
+      {
+        "path_type": "direct_purchase",
+        "label_text": "Get it now / Subscribe / Install",
+        "location": "primary_cta_button"
+      },
+      {
+        "path_type": "contact_sales",
+        "label_text": "Contact sales / Request pricing",
+        "location": "pricing_section_or_footer",
+        "conditions": "always"
+      }
+    ],
+    "primary_cta_placement": "header_and_bottom_of_overview",
+    "freemium_model": "often_available"
+  },
+  "cta_ladder": [],
+  "search_behavior": {
+    "customer service agent": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_category_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "invoice processing": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "zbrqx": {
+      "result_count": 0,
+      "zero_result_handling": "show_empty_state_or_suggestions",
+      "fallback_behavior": "suggests_popular_or_shows_all_products"
+    }
+  },
+  "evidence_fields": [],
+  "gaps_and_notes": [
+    "Primary target: AI Agents for Sales, Service, and Commerce",
+    "Listing model: Salesforce ecosystem plugins",
+    "Standard marketplace schema observed"
+  ],
+  "blocked": [],
+  "additional_observations": {
+    "is_baseline": false,
+    "marketplace_focus": "AI Agents for Sales, Service, and Commerce",
+    "primary_publisher_types": [
+      "Vendors",
+      "Service partners",
+      "Community contributors"
+    ],
+    "discovery_emphasis": "use_case_based",
+    "listing_effort_to_publish": "medium"
+  }
+}

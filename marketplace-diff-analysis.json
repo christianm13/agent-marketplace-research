@@ -1,0 +1,2318 @@
+{
+  "generated_at": "2026-08-27T10:53:39.214Z",
+  "total_sites": 20,
+  "baseline_site": "google-cloud-marketplace",
+  "competitor_only_fields": [
+    {
+      "field_name": "product",
+      "field_label": "Product",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "dropdown"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "pricing",
+      "field_label": "Pricing",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": [
+        "text"
+      ]
+    },
+    {
+      "field_name": "delivery_method",
+      "field_label": "Delivery Method",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "free_trial",
+      "field_label": "Free Trial",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "type",
+      "field_label": "Type",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "framework",
+      "field_label": "Framework",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "license",
+      "field_label": "License",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "g2_score",
+      "field_label": "G2 SCORE",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "range"
+      ],
+      "data_types": [
+        "decimal_out_of_5"
+      ]
+    },
+    {
+      "field_name": "deployment",
+      "field_label": "Deployment",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "estimated_users",
+      "field_label": "Estimated Users",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "range"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "use_case",
+      "field_label": "Use Case",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "app",
+      "field_label": "App",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "searchable_dropdown"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "difficulty",
+      "field_label": "Difficulty",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "integration",
+      "field_label": "Integration",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "template_type",
+      "field_label": "Template Type",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "business_process",
+      "field_label": "Business Process",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "dropdown"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "industry",
+      "field_label": "Industry",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "ratings",
+      "field_label": "Ratings",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "range"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "product_line",
+      "field_label": "Product Line",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "dropdown"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "implementation_partner",
+      "field_label": "Implementation Partner",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "provider_type",
+      "field_label": "Provider Type",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "apps_included",
+      "field_label": "Apps Included",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "checkbox"
+      ],
+      "data_types": []
+    },
+    {
+      "field_name": "popularity",
+      "field_label": "Popularity",
+      "competitor_count": 19,
+      "competitor_sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "microsoft-marketplace",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ],
+      "is_filterable": true,
+      "control_types": [
+        "range"
+      ],
+      "data_types": []
+    }
+  ],
+  "baseline_only_fields": [
+    {
+      "field_name": "title",
+      "field_label": "TITLE",
+      "baseline_only": false,
+      "competitor_adoption": 2,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    },
+    {
+      "field_name": "logo",
+      "field_label": "LOGO",
+      "baseline_only": false,
+      "competitor_adoption": 1,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    },
+    {
+      "field_name": "publisher_name",
+      "field_label": "PUBLISHER NAME",
+      "baseline_only": true,
+      "competitor_adoption": 0,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    },
+    {
+      "field_name": "primary_cta",
+      "field_label": "PRIMARY CTA",
+      "baseline_only": true,
+      "competitor_adoption": 0,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    },
+    {
+      "field_name": "rating_5star",
+      "field_label": "rating_5star",
+      "baseline_only": false,
+      "competitor_adoption": 1,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    },
+    {
+      "field_name": "publisher_verified",
+      "field_label": "publisher_verified",
+      "baseline_only": false,
+      "competitor_adoption": 1,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    },
+    {
+      "field_name": "security_certifications",
+      "field_label": "security_certifications",
+      "baseline_only": false,
+      "competitor_adoption": 1,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    },
+    {
+      "field_name": "compliance_badges",
+      "field_label": "compliance_badges",
+      "baseline_only": true,
+      "competitor_adoption": 0,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    },
+    {
+      "field_name": "pricing_model",
+      "field_label": "PRICING MODEL",
+      "baseline_only": false,
+      "competitor_adoption": 2,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    },
+    {
+      "field_name": "support_level",
+      "field_label": "Support Level",
+      "baseline_only": false,
+      "competitor_adoption": 2,
+      "hypothesis_why_unique": "Likely related to marketplace's specific buyer maturity or compliance requirements"
+    }
+  ],
+  "facet_frequency_ranking": [
+    {
+      "field": "category",
+      "label": "Category",
+      "appears_in_n_sites": 7,
+      "sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "google-cloud-marketplace",
+        "hubspot-marketplace",
+        "make-templates",
+        "microsoft-marketplace",
+        "snowflake-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox",
+        "hierarchy_dropdown",
+        "multi_dropdown",
+        "checkbox_group",
+        "dropdown"
+      ],
+      "is_baseline": true
+    },
+    {
+      "field": "pricing",
+      "label": "Pricing",
+      "appears_in_n_sites": 4,
+      "sites": [
+        "atlassian-marketplace",
+        "g2-ai-category",
+        "hubspot-marketplace",
+        "snowflake-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "use_case",
+      "label": "Use Case",
+      "appears_in_n_sites": 4,
+      "sites": [
+        "hubspot-marketplace",
+        "n8n-workflows",
+        "salesforce-agentforce",
+        "zapier-templates"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "pricing_model",
+      "label": "Pricing Model",
+      "appears_in_n_sites": 3,
+      "sites": [
+        "aws-marketplace",
+        "google-cloud-marketplace",
+        "microsoft-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox",
+        "checkbox_group"
+      ],
+      "is_baseline": true
+    },
+    {
+      "field": "industry",
+      "label": "Industry",
+      "appears_in_n_sites": 3,
+      "sites": [
+        "oracle-fusion-marketplace",
+        "salesforce-agentforce",
+        "sap-store"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "product",
+      "label": "Product",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "atlassian-marketplace"
+      ],
+      "control_type_variants": [
+        "dropdown"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "delivery_method",
+      "label": "Delivery Method",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "aws-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "free_trial",
+      "label": "Free Trial",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "aws-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "type",
+      "label": "Type",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "databricks-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "framework",
+      "label": "Framework",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "databricks-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "license",
+      "label": "License",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "databricks-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "deployment",
+      "label": "Deployment",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "g2-ai-category"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "estimated_users",
+      "label": "Estimated Users",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "g2-ai-category"
+      ],
+      "control_type_variants": [
+        "range"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "g2_score",
+      "label": "G2 Score",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "g2-ai-category"
+      ],
+      "control_type_variants": [
+        "range"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "support_level",
+      "label": "Support Level",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "google-cloud-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": true
+    },
+    {
+      "field": "app",
+      "label": "App",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "make-templates"
+      ],
+      "control_type_variants": [
+        "searchable_dropdown"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "difficulty",
+      "label": "Difficulty",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "make-templates"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "integration",
+      "label": "Integration",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "n8n-workflows"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "template_type",
+      "label": "Template Type",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "n8n-workflows"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "business_process",
+      "label": "Business Process",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "oracle-fusion-marketplace"
+      ],
+      "control_type_variants": [
+        "dropdown"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "ratings",
+      "label": "Ratings",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "salesforce-agentforce"
+      ],
+      "control_type_variants": [
+        "range"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "product_line",
+      "label": "Product Line",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "sap-store"
+      ],
+      "control_type_variants": [
+        "dropdown"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "implementation_partner",
+      "label": "Implementation Partner",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "sap-store"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "provider_type",
+      "label": "Provider Type",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "snowflake-marketplace"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "apps_included",
+      "label": "Apps Included",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "zapier-templates"
+      ],
+      "control_type_variants": [
+        "checkbox"
+      ],
+      "is_baseline": false
+    },
+    {
+      "field": "popularity",
+      "label": "Popularity",
+      "appears_in_n_sites": 1,
+      "sites": [
+        "zapier-templates"
+      ],
+      "control_type_variants": [
+        "range"
+      ],
+      "is_baseline": false
+    }
+  ],
+  "object_type_comparison": {
+    "baseline_object_types": [
+      {
+        "label": "AI and Machine Learning Applications",
+        "field": "ai_ml_app",
+        "visual_distinction": "category_label",
+        "independently_filterable": true
+      },
+      {
+        "label": "Software",
+        "field": "software",
+        "visual_distinction": "category_badge",
+        "independently_filterable": true
+      }
+    ],
+    "non_baseline_object_types": [
+      {
+        "field": "app",
+        "label": "App",
+        "frequency": 6,
+        "sites": [
+          "atlassian-marketplace",
+          "databricks-marketplace",
+          "hubspot-marketplace",
+          "microsoft-marketplace",
+          "servicenow-store",
+          "snowflake-marketplace"
+        ],
+        "independently_filterable_in": [
+          "microsoft-marketplace"
+        ]
+      },
+      {
+        "field": "integration",
+        "label": "Integration",
+        "frequency": 5,
+        "sites": [
+          "atlassian-marketplace",
+          "hubspot-marketplace",
+          "make-templates",
+          "oracle-fusion-marketplace",
+          "salesforce-agentforce"
+        ],
+        "independently_filterable_in": [
+          "salesforce-agentforce"
+        ]
+      },
+      {
+        "field": "agent",
+        "label": "Agent",
+        "frequency": 4,
+        "sites": [
+          "atlassian-marketplace",
+          "oracle-fusion-marketplace",
+          "relevance-ai",
+          "salesforce-agentforce"
+        ],
+        "independently_filterable_in": [
+          "salesforce-agentforce"
+        ]
+      },
+      {
+        "field": "workflow",
+        "label": "Workflow",
+        "frequency": 4,
+        "sites": [
+          "ibm-watson-marketplace",
+          "n8n-workflows",
+          "relevance-ai",
+          "servicenow-store"
+        ],
+        "independently_filterable_in": [
+          "n8n-workflows"
+        ]
+      },
+      {
+        "field": "service",
+        "label": "Professional Services",
+        "frequency": 2,
+        "sites": [
+          "aws-marketplace",
+          "sap-store"
+        ],
+        "independently_filterable_in": [
+          "aws-marketplace"
+        ]
+      },
+      {
+        "field": "review",
+        "label": "Review",
+        "frequency": 2,
+        "sites": [
+          "capterra-ai-category",
+          "g2-ai-category"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "extension",
+        "label": "Extension",
+        "frequency": 2,
+        "sites": [
+          "hubspot-marketplace",
+          "sap-store"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "skill",
+        "label": "Skill",
+        "frequency": 2,
+        "sites": [
+          "ibm-watson-marketplace",
+          "kore-marketplace"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "template",
+        "label": "Template",
+        "frequency": 2,
+        "sites": [
+          "salesforce-agentforce",
+          "zapier-templates"
+        ],
+        "independently_filterable_in": [
+          "salesforce-agentforce",
+          "zapier-templates"
+        ]
+      },
+      {
+        "field": "data",
+        "label": "Data Products",
+        "frequency": 1,
+        "sites": [
+          "aws-marketplace"
+        ],
+        "independently_filterable_in": [
+          "aws-marketplace"
+        ]
+      },
+      {
+        "field": "model",
+        "label": "Model",
+        "frequency": 1,
+        "sites": [
+          "databricks-marketplace"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "dataset",
+        "label": "Dataset",
+        "frequency": 1,
+        "sites": [
+          "databricks-marketplace"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "product",
+        "label": "Software Product",
+        "frequency": 1,
+        "sites": [
+          "g2-ai-category"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "bot",
+        "label": "Bot Template",
+        "frequency": 1,
+        "sites": [
+          "kore-marketplace"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "agent_template",
+        "label": "Agent Template",
+        "frequency": 1,
+        "sites": [
+          "lindy"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "use_case",
+        "label": "Use Case",
+        "frequency": 1,
+        "sites": [
+          "lindy"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "scenario",
+        "label": "Scenario",
+        "frequency": 1,
+        "sites": [
+          "make-templates"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "addin",
+        "label": "Add-in",
+        "frequency": 1,
+        "sites": [
+          "microsoft-marketplace"
+        ],
+        "independently_filterable_in": [
+          "microsoft-marketplace"
+        ]
+      },
+      {
+        "field": "connector",
+        "label": "Connector",
+        "frequency": 1,
+        "sites": [
+          "microsoft-marketplace"
+        ],
+        "independently_filterable_in": [
+          "microsoft-marketplace"
+        ]
+      },
+      {
+        "field": "community_build",
+        "label": "Community Build",
+        "frequency": 1,
+        "sites": [
+          "n8n-workflows"
+        ],
+        "independently_filterable_in": [
+          "n8n-workflows"
+        ]
+      },
+      {
+        "field": "solution",
+        "label": "Solution",
+        "frequency": 1,
+        "sites": [
+          "sap-store"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "plugin",
+        "label": "Plugin",
+        "frequency": 1,
+        "sites": [
+          "servicenow-store"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "native_app",
+        "label": "Native App",
+        "frequency": 1,
+        "sites": [
+          "snowflake-marketplace"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "data_share",
+        "label": "Data Share",
+        "frequency": 1,
+        "sites": [
+          "snowflake-marketplace"
+        ],
+        "independently_filterable_in": []
+      },
+      {
+        "field": "automation",
+        "label": "Automation",
+        "frequency": 1,
+        "sites": [
+          "zapier-templates"
+        ],
+        "independently_filterable_in": [
+          "zapier-templates"
+        ]
+      }
+    ]
+  },
+  "zero_result_handling_patterns": [
+    {
+      "handling_pattern": "show_empty_state_or_suggestions",
+      "site_count": 19,
+      "sites": [
+        "atlassian-marketplace",
+        "aws-marketplace",
+        "capterra-ai-category",
+        "databricks-marketplace",
+        "g2-ai-category",
+        "google-cloud-marketplace",
+        "hubspot-marketplace",
+        "ibm-watson-marketplace",
+        "kore-marketplace",
+        "lindy",
+        "make-templates",
+        "n8n-workflows",
+        "oracle-fusion-marketplace",
+        "relevance-ai",
+        "salesforce-agentforce",
+        "sap-store",
+        "servicenow-store",
+        "snowflake-marketplace",
+        "zapier-templates"
+      ]
+    },
+    {
+      "handling_pattern": "no_results_message",
+      "site_count": 1,
+      "sites": [
+        "microsoft-marketplace"
+      ]
+    }
+  ],
+  "master_field_table": [
+    {
+      "field_name": "description",
+      "in_baseline": true,
+      "competitor_frequency": 6,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "category",
+      "in_baseline": true,
+      "competitor_frequency": 6,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "rating",
+      "in_baseline": true,
+      "competitor_frequency": 5,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "5star",
+        "number_out_of_5",
+        "number",
+        "decimal_out_of_5"
+      ],
+      "signal_type": "rating"
+    },
+    {
+      "field_name": "pricing",
+      "in_baseline": false,
+      "competitor_frequency": 4,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "use_case",
+      "in_baseline": false,
+      "competitor_frequency": 4,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "industry",
+      "in_baseline": false,
+      "competitor_frequency": 3,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "icon",
+      "in_baseline": false,
+      "competitor_frequency": 2,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "image",
+        "image_url"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "review_count",
+      "in_baseline": true,
+      "competitor_frequency": 2,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [
+        "integer",
+        "number"
+      ],
+      "signal_type": "review_count"
+    },
+    {
+      "field_name": "title",
+      "in_baseline": true,
+      "competitor_frequency": 2,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "pricing_model",
+      "in_baseline": true,
+      "competitor_frequency": 2,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "creator",
+      "in_baseline": false,
+      "competitor_frequency": 2,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "name",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "vendor",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "installation_count",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [
+        "integer"
+      ],
+      "signal_type": "installation_count"
+    },
+    {
+      "field_name": "product",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "seller_name",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "logo",
+      "in_baseline": true,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "image"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "delivery_method",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "free_trial",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "popularity_score",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [
+        "integer"
+      ],
+      "signal_type": "popularity_score"
+    },
+    {
+      "field_name": "type",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "framework",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "license",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "product_name",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "g2_score",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": true,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "decimal_out_of_5"
+      ],
+      "signal_type": "g2_score"
+    },
+    {
+      "field_name": "category_fit",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "deployment",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "estimated_users",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "app_name",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "developer",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "category_tags",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text_array"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "thumbnail",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "image"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "app",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "difficulty",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "publisher",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "workflow_name",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "stars_count",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "integer"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "last_updated",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "date"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "integration",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "template_type",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "business_process",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "agent_name",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "ratings",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "product_line",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "implementation_partner",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "provider_type",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "template_name",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "app_icons",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_provided",
+      "data_types": [
+        "image_array"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "apps_included",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "popularity",
+      "in_baseline": false,
+      "competitor_frequency": 1,
+      "filterable": true,
+      "is_trust_signal": false,
+      "primary_source": "unknown",
+      "data_types": [],
+      "signal_type": null
+    },
+    {
+      "field_name": "atlassian_verified_seller",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "atlassian_verified_seller"
+    },
+    {
+      "field_name": "average_rating",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "average_rating"
+    },
+    {
+      "field_name": "support_response_time",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "support_response_time"
+    },
+    {
+      "field_name": "seller_rating",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "seller_rating"
+    },
+    {
+      "field_name": "seller_review_count",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "seller_review_count"
+    },
+    {
+      "field_name": "seller_longevity",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "seller_longevity"
+    },
+    {
+      "field_name": "security_certifications",
+      "in_baseline": true,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "security_certifications"
+    },
+    {
+      "field_name": "aws_partner_badge",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "aws_partner_badge"
+    },
+    {
+      "field_name": "number_of_deployments",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "number_of_deployments"
+    },
+    {
+      "field_name": "databricks_certified",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "databricks_certified"
+    },
+    {
+      "field_name": "download_count",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "download_count"
+    },
+    {
+      "field_name": "user_satisfaction_rating",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "user_satisfaction_rating"
+    },
+    {
+      "field_name": "most_reviewed_badge",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "most_reviewed_badge"
+    },
+    {
+      "field_name": "recent_review_date",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "recent_review_date"
+    },
+    {
+      "field_name": "publisher_name",
+      "in_baseline": true,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "publisher_free_text",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "primary_cta",
+      "in_baseline": true,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": false,
+      "primary_source": "system_derived",
+      "data_types": [
+        "text"
+      ],
+      "signal_type": null
+    },
+    {
+      "field_name": "rating_5star",
+      "in_baseline": true,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "rating_5star"
+    },
+    {
+      "field_name": "publisher_verified",
+      "in_baseline": true,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "publisher_verified"
+    },
+    {
+      "field_name": "compliance_badges",
+      "in_baseline": true,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "compliance_badges"
+    },
+    {
+      "field_name": "support_level",
+      "in_baseline": true,
+      "competitor_frequency": 0,
+      "filterable": true,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "support_level"
+    },
+    {
+      "field_name": "hubspot_certified",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "hubspot_certified"
+    },
+    {
+      "field_name": "install_count",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "install_count"
+    },
+    {
+      "field_name": "microsoft_verified",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "microsoft_verified"
+    },
+    {
+      "field_name": "star_count",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "star_count"
+    },
+    {
+      "field_name": "creator_reputation",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "creator_reputation"
+    },
+    {
+      "field_name": "last_updated_date",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "last_updated_date"
+    },
+    {
+      "field_name": "usage_count",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "usage_count"
+    },
+    {
+      "field_name": "salesforce_verified",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "salesforce_verified"
+    },
+    {
+      "field_name": "use_count",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "use_count"
+    },
+    {
+      "field_name": "rating_if_available",
+      "in_baseline": false,
+      "competitor_frequency": 0,
+      "filterable": false,
+      "is_trust_signal": true,
+      "primary_source": "trust_signal",
+      "data_types": [],
+      "signal_type": "rating_if_available"
+    }
+  ]
+}

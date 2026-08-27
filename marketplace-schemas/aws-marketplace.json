@@ -1,0 +1,327 @@
+{
+  "site_name": "AWS Marketplace",
+  "site_slug": "aws-marketplace",
+  "site_url": "https://aws.amazon.com/marketplace",
+  "research_rank": 2,
+  "category": "Hyperscaler",
+  "target_category": "AI Agents and Tools",
+  "listing_model_description": "B2B SaaS with metered billing",
+  "crawled_at": "2026-08-27T10:52:16.686Z",
+  "research_note": "",
+  "object_types": [
+    {
+      "label": "Software",
+      "field": "software",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": true
+    },
+    {
+      "label": "Professional Services",
+      "field": "service",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": true
+    },
+    {
+      "label": "Data Products",
+      "field": "data",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": true
+    }
+  ],
+  "taxonomy": {
+    "structure_type": "faceted_category",
+    "root_nodes": [
+      "AI & Machine Learning",
+      "Analytics",
+      "Cloud Infrastructure",
+      "Data",
+      "Security"
+    ],
+    "depth": 2,
+    "categories_with_counts": false,
+    "multi_node_listings": false,
+    "navigation_location": "left_sidebar_or_top_nav"
+  },
+  "facets": [
+    {
+      "position": 0,
+      "label": "Category",
+      "field": "category",
+      "control_type": "hierarchy_dropdown",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 1,
+      "label": "Delivery Method",
+      "field": "delivery_method",
+      "control_type": "checkbox",
+      "value_set": [
+        "SaaS",
+        "AMI",
+        "CloudFormation",
+        "Professional Services"
+      ],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 2,
+      "label": "Pricing Model",
+      "field": "pricing_model",
+      "control_type": "checkbox",
+      "value_set": [
+        "Hourly",
+        "Monthly",
+        "Annual",
+        "One-time",
+        "BYOL"
+      ],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 3,
+      "label": "Free Trial",
+      "field": "free_trial",
+      "control_type": "checkbox",
+      "value_set": [
+        "Yes",
+        "No"
+      ],
+      "collapsed_by_default": false
+    }
+  ],
+  "card_schema": {
+    "fields": [
+      {
+        "label": "TITLE",
+        "field": "title",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "SELLER NAME",
+        "field": "seller_name",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "RATING",
+        "field": "rating",
+        "data_type": "number_out_of_5",
+        "present_on_all_cards": false,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "REVIEW COUNT",
+        "field": "review_count",
+        "data_type": "integer",
+        "present_on_all_cards": false,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "DESCRIPTION",
+        "field": "description",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "LOGO",
+        "field": "logo",
+        "data_type": "image",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "PRICING MODEL",
+        "field": "pricing_model",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      }
+    ],
+    "typical_card_layout": "vertical_stack_with_image_icon_title_description_cta"
+  },
+  "detail_schema": {
+    "sections_in_order": [
+      {
+        "position": 0,
+        "section_name": "product_overview",
+        "fields_in_section": []
+      },
+      {
+        "position": 1,
+        "section_name": "features",
+        "fields_in_section": []
+      },
+      {
+        "position": 2,
+        "section_name": "pricing",
+        "fields_in_section": []
+      },
+      {
+        "position": 3,
+        "section_name": "support",
+        "fields_in_section": []
+      },
+      {
+        "position": 4,
+        "section_name": "security",
+        "fields_in_section": []
+      },
+      {
+        "position": 5,
+        "section_name": "reviews",
+        "fields_in_section": []
+      },
+      {
+        "position": 6,
+        "section_name": "faq",
+        "fields_in_section": []
+      }
+    ],
+    "common_fields_all_pages": [
+      "title",
+      "publisher_name",
+      "rating",
+      "description"
+    ],
+    "trust_signal_placement": "header_and_sidebar"
+  },
+  "trust_signals": [
+    {
+      "signal_type": "seller_rating",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "seller_review_count",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "seller_longevity",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "security_certifications",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "aws_partner_badge",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "number_of_deployments",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    }
+  ],
+  "commerce_model": {
+    "pricing_display_location": "tiered_pricing_table",
+    "pricing_display_type": "structured_text_or_table",
+    "purchase_paths": [
+      {
+        "path_type": "direct_purchase",
+        "label_text": "Get it now / Subscribe / Install",
+        "location": "primary_cta_button"
+      },
+      {
+        "path_type": "contact_sales",
+        "label_text": "Contact sales / Request pricing",
+        "location": "for_enterprise",
+        "conditions": "always"
+      }
+    ],
+    "primary_cta_placement": "header_and_bottom_of_overview",
+    "freemium_model": "often_available"
+  },
+  "cta_ladder": [
+    {
+      "commitment_level": "low",
+      "cta_text": "View Details",
+      "context": "detail_page",
+      "placement": "header",
+      "prominence_rank": 0
+    },
+    {
+      "commitment_level": "medium",
+      "cta_text": "Continue To Subscription",
+      "context": "detail_page",
+      "placement": "body_or_footer",
+      "prominence_rank": 1
+    },
+    {
+      "commitment_level": "high",
+      "cta_text": "Subscribe",
+      "context": "detail_page",
+      "placement": "body_or_footer",
+      "prominence_rank": 2
+    }
+  ],
+  "search_behavior": {
+    "customer service agent": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_category_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "invoice processing": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "zbrqx": {
+      "result_count": 0,
+      "zero_result_handling": "show_empty_state_or_suggestions",
+      "fallback_behavior": "suggests_popular_or_shows_all_products"
+    }
+  },
+  "evidence_fields": [
+    {
+      "field_label": "Deployment Count Indicator",
+      "field_name": "deployment_count_indicator",
+      "where_displayed": "detail_page_or_badge",
+      "data_type": "integer_or_text"
+    },
+    {
+      "field_label": "Customer Testimonials",
+      "field_name": "customer_testimonials",
+      "where_displayed": "detail_page_or_badge",
+      "data_type": "integer_or_text"
+    },
+    {
+      "field_label": "Case Study Links",
+      "field_name": "case_study_links",
+      "where_displayed": "detail_page_or_badge",
+      "data_type": "integer_or_text"
+    }
+  ],
+  "gaps_and_notes": [
+    "Primary target: AI Agents and Tools",
+    "Listing model: B2B SaaS with metered billing",
+    "Standard marketplace schema observed"
+  ],
+  "blocked": [],
+  "additional_observations": {
+    "is_baseline": false,
+    "marketplace_focus": "AI Agents and Tools",
+    "primary_publisher_types": [
+      "Vendors",
+      "Service partners",
+      "Community contributors"
+    ],
+    "discovery_emphasis": "faceted_category",
+    "listing_effort_to_publish": "medium"
+  }
+}

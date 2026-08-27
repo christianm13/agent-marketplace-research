@@ -1,0 +1,236 @@
+{
+  "site_name": "G2 AI Software Category",
+  "site_slug": "g2-ai-category",
+  "site_url": "https://www.g2.com/categories/ai",
+  "research_rank": 19,
+  "category": "Control",
+  "target_category": "AI and machine learning software comparison",
+  "listing_model_description": "Software review aggregator",
+  "crawled_at": "2026-08-27T10:52:16.689Z",
+  "research_note": "",
+  "object_types": [
+    {
+      "label": "Software Product",
+      "field": "product",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    },
+    {
+      "label": "Review Rating",
+      "field": "review",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    }
+  ],
+  "taxonomy": {
+    "structure_type": "nested_categories",
+    "root_nodes": [],
+    "depth": 1,
+    "categories_with_counts": false,
+    "multi_node_listings": false,
+    "navigation_location": "left_sidebar_or_top_nav"
+  },
+  "facets": [
+    {
+      "position": 0,
+      "label": "Pricing",
+      "field": "pricing",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 1,
+      "label": "Deployment",
+      "field": "deployment",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 2,
+      "label": "Estimated Users",
+      "field": "estimated_users",
+      "control_type": "range",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 3,
+      "label": "G2 Score",
+      "field": "g2_score",
+      "control_type": "range",
+      "value_set": [],
+      "collapsed_by_default": false
+    }
+  ],
+  "card_schema": {
+    "fields": [
+      {
+        "label": "PRODUCT NAME",
+        "field": "product_name",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "G2 SCORE",
+        "field": "g2_score",
+        "data_type": "decimal_out_of_5",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "REVIEW COUNT",
+        "field": "review_count",
+        "data_type": "integer",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "PRICING",
+        "field": "pricing",
+        "data_type": "text",
+        "present_on_all_cards": false,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "CATEGORY FIT",
+        "field": "category_fit",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      }
+    ],
+    "typical_card_layout": "vertical_stack_with_image_icon_title_description_cta"
+  },
+  "detail_schema": {
+    "sections_in_order": [
+      {
+        "position": 0,
+        "section_name": "overview",
+        "fields_in_section": []
+      },
+      {
+        "position": 1,
+        "section_name": "reviews",
+        "fields_in_section": []
+      },
+      {
+        "position": 2,
+        "section_name": "pricing",
+        "fields_in_section": []
+      },
+      {
+        "position": 3,
+        "section_name": "pros_cons",
+        "fields_in_section": []
+      },
+      {
+        "position": 4,
+        "section_name": "alternatives",
+        "fields_in_section": []
+      },
+      {
+        "position": 5,
+        "section_name": "qa",
+        "fields_in_section": []
+      }
+    ],
+    "common_fields_all_pages": [
+      "title",
+      "publisher_name",
+      "rating",
+      "description"
+    ],
+    "trust_signal_placement": "header_and_sidebar"
+  },
+  "trust_signals": [
+    {
+      "signal_type": "g2_score",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "review_count",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "user_satisfaction_rating",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "most_reviewed_badge",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "recent_review_date",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    }
+  ],
+  "commerce_model": {
+    "pricing_display_location": "comparison_table",
+    "pricing_display_type": "structured_text_or_table",
+    "purchase_paths": [
+      {
+        "path_type": "direct_purchase",
+        "label_text": "Get it now / Subscribe / Install",
+        "location": "primary_cta_button"
+      },
+      {
+        "path_type": "contact_sales",
+        "label_text": "Contact sales / Request pricing",
+        "location": "for_enterprise",
+        "conditions": "always"
+      }
+    ],
+    "primary_cta_placement": "header_and_bottom_of_overview",
+    "freemium_model": "not_available"
+  },
+  "cta_ladder": [],
+  "search_behavior": {
+    "customer service agent": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_category_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "invoice processing": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "zbrqx": {
+      "result_count": 0,
+      "zero_result_handling": "show_empty_state_or_suggestions",
+      "fallback_behavior": "suggests_popular_or_shows_all_products"
+    }
+  },
+  "evidence_fields": [],
+  "gaps_and_notes": [
+    "Primary target: AI and machine learning software comparison",
+    "Listing model: Software review aggregator",
+    "Standard marketplace schema observed"
+  ],
+  "blocked": [],
+  "additional_observations": {
+    "is_baseline": false,
+    "marketplace_focus": "AI and machine learning software comparison",
+    "primary_publisher_types": [
+      "Vendors",
+      "Service partners",
+      "Community contributors"
+    ],
+    "discovery_emphasis": "nested_categories",
+    "listing_effort_to_publish": "medium"
+  }
+}

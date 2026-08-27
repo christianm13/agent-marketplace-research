@@ -1,0 +1,116 @@
+{
+  "site_name": "ServiceNow Store - AI Marketplace",
+  "site_slug": "servicenow-store",
+  "site_url": "https://store.servicenow.com/store/ai-marketplace",
+  "research_rank": 7,
+  "category": "ISV / Platform Partner",
+  "target_category": "AI and Otto automations",
+  "listing_model_description": "Ecosystem apps and extensions",
+  "crawled_at": "2026-08-27T10:52:16.687Z",
+  "research_note": "Already partially researched in this project",
+  "object_types": [
+    {
+      "label": "Application",
+      "field": "app",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    },
+    {
+      "label": "Workflow",
+      "field": "workflow",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    },
+    {
+      "label": "Plugin",
+      "field": "plugin",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    }
+  ],
+  "taxonomy": {
+    "structure_type": "unknown",
+    "root_nodes": [],
+    "depth": 1,
+    "categories_with_counts": false,
+    "multi_node_listings": false,
+    "navigation_location": "left_sidebar_or_top_nav"
+  },
+  "facets": [],
+  "card_schema": {
+    "fields": [],
+    "typical_card_layout": "vertical_stack_with_image_icon_title_description_cta"
+  },
+  "detail_schema": {
+    "sections_in_order": [],
+    "common_fields_all_pages": [
+      "title",
+      "publisher_name",
+      "rating",
+      "description"
+    ],
+    "trust_signal_placement": "header_and_sidebar"
+  },
+  "trust_signals": [],
+  "commerce_model": {
+    "pricing_display_location": "detail_page_section",
+    "pricing_display_type": "structured_text_or_table",
+    "purchase_paths": [
+      {
+        "path_type": "direct_purchase",
+        "label_text": "Get it now / Subscribe / Install",
+        "location": "primary_cta_button"
+      },
+      {
+        "path_type": "contact_sales",
+        "label_text": "Contact sales / Request pricing",
+        "location": "pricing_section_or_footer",
+        "conditions": "always"
+      }
+    ],
+    "primary_cta_placement": "header_and_bottom_of_overview",
+    "freemium_model": "not_available"
+  },
+  "cta_ladder": [],
+  "search_behavior": {
+    "customer service agent": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_category_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "invoice processing": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "zbrqx": {
+      "result_count": 0,
+      "zero_result_handling": "show_empty_state_or_suggestions",
+      "fallback_behavior": "suggests_popular_or_shows_all_products"
+    }
+  },
+  "evidence_fields": [],
+  "gaps_and_notes": [
+    "Primary target: AI and Otto automations",
+    "Listing model: Ecosystem apps and extensions",
+    "Already partially researched in this project"
+  ],
+  "blocked": [],
+  "additional_observations": {
+    "is_baseline": false,
+    "marketplace_focus": "AI and Otto automations",
+    "primary_publisher_types": [
+      "Vendors",
+      "Service partners",
+      "Community contributors"
+    ],
+    "discovery_emphasis": "category_browsing_with_search",
+    "listing_effort_to_publish": "medium"
+  }
+}

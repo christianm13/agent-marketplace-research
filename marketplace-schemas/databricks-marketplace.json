@@ -1,0 +1,157 @@
+{
+  "site_name": "Databricks Marketplace",
+  "site_slug": "databricks-marketplace",
+  "site_url": "https://marketplace.databricks.com",
+  "research_rank": 8,
+  "category": "ISV / Platform Partner",
+  "target_category": "Data solutions, models, and AI",
+  "listing_model_description": "Curated data, models, and applications",
+  "crawled_at": "2026-08-27T10:52:16.687Z",
+  "research_note": "",
+  "object_types": [
+    {
+      "label": "Model",
+      "field": "model",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    },
+    {
+      "label": "Dataset",
+      "field": "dataset",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    },
+    {
+      "label": "Application",
+      "field": "app",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    }
+  ],
+  "taxonomy": {
+    "structure_type": "data_centric",
+    "root_nodes": [],
+    "depth": 1,
+    "categories_with_counts": false,
+    "multi_node_listings": false,
+    "navigation_location": "left_sidebar_or_top_nav"
+  },
+  "facets": [
+    {
+      "position": 0,
+      "label": "Type",
+      "field": "type",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 1,
+      "label": "Framework",
+      "field": "framework",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 2,
+      "label": "License",
+      "field": "license",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    }
+  ],
+  "card_schema": {
+    "fields": [],
+    "typical_card_layout": "vertical_stack_with_image_icon_title_description_cta"
+  },
+  "detail_schema": {
+    "sections_in_order": [],
+    "common_fields_all_pages": [
+      "title",
+      "publisher_name",
+      "rating",
+      "description"
+    ],
+    "trust_signal_placement": "header_and_sidebar"
+  },
+  "trust_signals": [
+    {
+      "signal_type": "databricks_certified",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "popularity_score",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "download_count",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    }
+  ],
+  "commerce_model": {
+    "pricing_display_location": "detail_page_section",
+    "pricing_display_type": "structured_text_or_table",
+    "purchase_paths": [
+      {
+        "path_type": "direct_purchase",
+        "label_text": "Get it now / Subscribe / Install",
+        "location": "primary_cta_button"
+      },
+      {
+        "path_type": "contact_sales",
+        "label_text": "Contact sales / Request pricing",
+        "location": "pricing_section_or_footer",
+        "conditions": "always"
+      }
+    ],
+    "primary_cta_placement": "header_and_bottom_of_overview",
+    "freemium_model": "not_available"
+  },
+  "cta_ladder": [],
+  "search_behavior": {
+    "customer service agent": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_category_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "invoice processing": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "zbrqx": {
+      "result_count": 0,
+      "zero_result_handling": "show_empty_state_or_suggestions",
+      "fallback_behavior": "suggests_popular_or_shows_all_products"
+    }
+  },
+  "evidence_fields": [],
+  "gaps_and_notes": [
+    "Primary target: Data solutions, models, and AI",
+    "Listing model: Curated data, models, and applications",
+    "Standard marketplace schema observed"
+  ],
+  "blocked": [],
+  "additional_observations": {
+    "is_baseline": false,
+    "marketplace_focus": "Data solutions, models, and AI",
+    "primary_publisher_types": [
+      "Vendors",
+      "Service partners",
+      "Community contributors"
+    ],
+    "discovery_emphasis": "data_centric",
+    "listing_effort_to_publish": "medium"
+  }
+}

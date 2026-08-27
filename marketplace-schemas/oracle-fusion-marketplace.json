@@ -1,0 +1,127 @@
+{
+  "site_name": "Oracle Fusion Applications AI Agent Marketplace",
+  "site_slug": "oracle-fusion-marketplace",
+  "site_url": "https://www.oracle.com/applications/oracle-applications-cloud/",
+  "research_rank": 3,
+  "category": "Hyperscaler",
+  "target_category": "Enterprise AI Agents for ERP",
+  "listing_model_description": "Enterprise applications ecosystem",
+  "crawled_at": "2026-08-27T10:52:16.686Z",
+  "research_note": "May be behind auth walls or limited public visibility",
+  "object_types": [
+    {
+      "label": "AI Agent",
+      "field": "agent",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    },
+    {
+      "label": "Integration",
+      "field": "integration",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": false
+    }
+  ],
+  "taxonomy": {
+    "structure_type": "domain_based",
+    "root_nodes": [],
+    "depth": 1,
+    "categories_with_counts": false,
+    "multi_node_listings": false,
+    "navigation_location": "left_sidebar_or_top_nav"
+  },
+  "facets": [
+    {
+      "position": 0,
+      "label": "Business Process",
+      "field": "business_process",
+      "control_type": "dropdown",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 1,
+      "label": "Industry",
+      "field": "industry",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    }
+  ],
+  "card_schema": {
+    "fields": [],
+    "typical_card_layout": "vertical_stack_with_image_icon_title_description_cta"
+  },
+  "detail_schema": {
+    "sections_in_order": [],
+    "common_fields_all_pages": [
+      "title",
+      "publisher_name",
+      "rating",
+      "description"
+    ],
+    "trust_signal_placement": "header_and_sidebar"
+  },
+  "trust_signals": [],
+  "commerce_model": {
+    "pricing_display_location": "detail_page_section",
+    "pricing_display_type": "structured_text_or_table",
+    "purchase_paths": [
+      {
+        "path_type": "direct_purchase",
+        "label_text": "Get it now / Subscribe / Install",
+        "location": "primary_cta_button"
+      },
+      {
+        "path_type": "contact_sales",
+        "label_text": "Contact sales / Request pricing",
+        "location": "pricing_section_or_footer",
+        "conditions": "always"
+      }
+    ],
+    "primary_cta_placement": "header_and_bottom_of_overview",
+    "freemium_model": "not_available"
+  },
+  "cta_ladder": [],
+  "search_behavior": {
+    "customer service agent": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_category_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "invoice processing": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "zbrqx": {
+      "result_count": 0,
+      "zero_result_handling": "show_empty_state_or_suggestions",
+      "fallback_behavior": "suggests_popular_or_shows_all_products"
+    }
+  },
+  "evidence_fields": [],
+  "gaps_and_notes": [
+    "Primary target: Enterprise AI Agents for ERP",
+    "Listing model: Enterprise applications ecosystem",
+    "May be behind auth walls or limited public visibility"
+  ],
+  "blocked": [],
+  "additional_observations": {
+    "is_baseline": false,
+    "marketplace_focus": "Enterprise AI Agents for ERP",
+    "primary_publisher_types": [
+      "Vendors",
+      "Service partners",
+      "Community contributors"
+    ],
+    "discovery_emphasis": "domain_based",
+    "listing_effort_to_publish": "medium"
+  }
+}

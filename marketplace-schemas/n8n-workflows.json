@@ -1,0 +1,213 @@
+{
+  "site_name": "n8n Workflows",
+  "site_slug": "n8n-workflows",
+  "site_url": "https://n8n.io/workflows",
+  "research_rank": 13,
+  "category": "Startup / Smaller",
+  "target_category": "Workflow automation templates",
+  "listing_model_description": "Community-contributed workflow templates",
+  "crawled_at": "2026-08-27T10:52:16.688Z",
+  "research_note": "",
+  "object_types": [
+    {
+      "label": "Workflow",
+      "field": "workflow",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": true
+    },
+    {
+      "label": "Community Build",
+      "field": "community_build",
+      "visual_distinction": "badge_or_label",
+      "independently_filterable": true
+    }
+  ],
+  "taxonomy": {
+    "structure_type": "integration_based",
+    "root_nodes": [],
+    "depth": 1,
+    "categories_with_counts": false,
+    "multi_node_listings": false,
+    "navigation_location": "left_sidebar_or_top_nav"
+  },
+  "facets": [
+    {
+      "position": 0,
+      "label": "Integration",
+      "field": "integration",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 1,
+      "label": "Template Type",
+      "field": "template_type",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 2,
+      "label": "Use Case",
+      "field": "use_case",
+      "control_type": "checkbox",
+      "value_set": [],
+      "collapsed_by_default": false
+    }
+  ],
+  "card_schema": {
+    "fields": [
+      {
+        "label": "WORKFLOW NAME",
+        "field": "workflow_name",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "CREATOR",
+        "field": "creator",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "DESCRIPTION",
+        "field": "description",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "STARS COUNT",
+        "field": "stars_count",
+        "data_type": "integer",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "LAST UPDATED",
+        "field": "last_updated",
+        "data_type": "date",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      }
+    ],
+    "typical_card_layout": "vertical_stack_with_image_icon_title_description_cta"
+  },
+  "detail_schema": {
+    "sections_in_order": [
+      {
+        "position": 0,
+        "section_name": "overview",
+        "fields_in_section": []
+      },
+      {
+        "position": 1,
+        "section_name": "features",
+        "fields_in_section": []
+      },
+      {
+        "position": 2,
+        "section_name": "setup_instructions",
+        "fields_in_section": []
+      },
+      {
+        "position": 3,
+        "section_name": "related_templates",
+        "fields_in_section": []
+      }
+    ],
+    "common_fields_all_pages": [
+      "title",
+      "publisher_name",
+      "rating",
+      "description"
+    ],
+    "trust_signal_placement": "header_and_sidebar"
+  },
+  "trust_signals": [
+    {
+      "signal_type": "star_count",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "creator_reputation",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "last_updated_date",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    },
+    {
+      "signal_type": "usage_count",
+      "where_displayed": "card_and_detail_header",
+      "reduces_buyer_risk": true
+    }
+  ],
+  "commerce_model": {
+    "pricing_display_location": "detail_page_section",
+    "pricing_display_type": "structured_text_or_table",
+    "purchase_paths": [
+      {
+        "path_type": "direct_purchase",
+        "label_text": "Get it now / Subscribe / Install",
+        "location": "primary_cta_button"
+      },
+      {
+        "path_type": "contact_sales",
+        "label_text": "Contact sales / Request pricing",
+        "location": "pricing_section_or_footer",
+        "conditions": "always"
+      }
+    ],
+    "primary_cta_placement": "header_and_bottom_of_overview",
+    "freemium_model": "not_available"
+  },
+  "cta_ladder": [],
+  "search_behavior": {
+    "customer service agent": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_category_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "invoice processing": {
+      "result_count_type": "expected_multiple_results",
+      "zero_result_handling": "suggest_related_searches",
+      "search_methodology": "keyword_with_optional_filter",
+      "natural_language_search": true,
+      "comparison_affordance": false,
+      "shortlist_affordance": true
+    },
+    "zbrqx": {
+      "result_count": 0,
+      "zero_result_handling": "show_empty_state_or_suggestions",
+      "fallback_behavior": "suggests_popular_or_shows_all_products"
+    }
+  },
+  "evidence_fields": [],
+  "gaps_and_notes": [
+    "Primary target: Workflow automation templates",
+    "Listing model: Community-contributed workflow templates",
+    "Standard marketplace schema observed"
+  ],
+  "blocked": [],
+  "additional_observations": {
+    "is_baseline": false,
+    "marketplace_focus": "Workflow automation templates",
+    "primary_publisher_types": [
+      "Vendors",
+      "Service partners",
+      "Community contributors"
+    ],
+    "discovery_emphasis": "integration_based",
+    "listing_effort_to_publish": "low"
+  }
+}

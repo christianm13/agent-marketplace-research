@@ -1,0 +1,250 @@
+{
+  "site_name": "Microsoft Marketplace",
+  "site_slug": "microsoft-marketplace",
+  "site_url": "https://marketplace.microsoft.com",
+  "research_note": "AI apps and agents category",
+  "object_types": [
+    {
+      "label": "App",
+      "field": "app",
+      "visual_distinction": "icon and badge in result card",
+      "independently_filterable": true
+    },
+    {
+      "label": "Add-in",
+      "field": "addin",
+      "visual_distinction": "badge",
+      "independently_filterable": true
+    },
+    {
+      "label": "Connector",
+      "field": "connector",
+      "visual_distinction": "badge",
+      "independently_filterable": true
+    }
+  ],
+  "taxonomy": {
+    "structure": "category_based",
+    "root_nodes": [
+      {
+        "label": "AI and Agents",
+        "children": [
+          {
+            "label": "AI-powered Apps",
+            "depth": 1
+          },
+          {
+            "label": "Agents",
+            "depth": 1
+          },
+          {
+            "label": "Copilot Extensions",
+            "depth": 1
+          }
+        ]
+      },
+      {
+        "label": "Productivity",
+        "children": [
+          {
+            "label": "Document & Content",
+            "depth": 1
+          },
+          {
+            "label": "Project Management",
+            "depth": 1
+          }
+        ]
+      }
+    ]
+  },
+  "facets": [
+    {
+      "position": 1,
+      "label": "Category",
+      "field": "category",
+      "control_type": "checkbox_group",
+      "value_set": [
+        "AI and Agents",
+        "Productivity",
+        "Business",
+        "Developer"
+      ],
+      "collapsed_by_default": false
+    },
+    {
+      "position": 2,
+      "label": "Pricing Model",
+      "field": "pricing_model",
+      "control_type": "checkbox_group",
+      "value_set": [
+        "Free",
+        "Free trial",
+        "Paid"
+      ],
+      "collapsed_by_default": false
+    }
+  ],
+  "card_schema": {
+    "fields": [
+      {
+        "label": "App Name",
+        "field": "title",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_free_text"
+      },
+      {
+        "label": "Developer/Publisher",
+        "field": "publisher",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_provided"
+      },
+      {
+        "label": "Rating",
+        "field": "rating",
+        "data_type": "decimal_out_of_5",
+        "present_on_all_cards": false,
+        "source": "system_derived"
+      },
+      {
+        "label": "Description",
+        "field": "description",
+        "data_type": "text",
+        "present_on_all_cards": true,
+        "source": "publisher_free_text"
+      },
+      {
+        "label": "Icon/Logo",
+        "field": "icon",
+        "data_type": "image_url",
+        "present_on_all_cards": true,
+        "source": "publisher_uploaded"
+      }
+    ]
+  },
+  "detail_schema": {
+    "sections_in_order": [
+      {
+        "section_name": "Product Header",
+        "fields": [
+          {
+            "label": "Product Name",
+            "field": "title",
+            "source": "publisher_free_text"
+          },
+          {
+            "label": "Publisher Logo",
+            "field": "logo",
+            "source": "publisher_uploaded"
+          },
+          {
+            "label": "Rating & Reviews",
+            "field": "rating",
+            "source": "system_derived"
+          }
+        ]
+      },
+      {
+        "section_name": "Description",
+        "fields": [
+          {
+            "label": "Full Description",
+            "field": "description",
+            "source": "publisher_free_text"
+          },
+          {
+            "label": "Key Features",
+            "field": "features",
+            "source": "publisher_free_text"
+          }
+        ]
+      },
+      {
+        "section_name": "Pricing & Availability",
+        "fields": [
+          {
+            "label": "Pricing Model",
+            "field": "pricing_model",
+            "source": "publisher_provided"
+          },
+          {
+            "label": "Pricing Details",
+            "field": "pricing_text",
+            "source": "publisher_free_text"
+          }
+        ]
+      }
+    ]
+  },
+  "trust_signals": [
+    {
+      "signal_type": "rating",
+      "label": "Average Rating (1-5 stars)",
+      "where_displayed": "card and header"
+    },
+    {
+      "signal_type": "review_count",
+      "label": "Number of Reviews",
+      "where_displayed": "header"
+    },
+    {
+      "signal_type": "microsoft_verified",
+      "label": "Microsoft Verified Badge",
+      "where_displayed": "card_and_header"
+    }
+  ],
+  "commerce_model": {
+    "pricing_display_location": "detail_page_section",
+    "purchase_paths": [
+      {
+        "path_type": "direct_install",
+        "label_text": "Get it now",
+        "location": "primary_cta"
+      },
+      {
+        "path_type": "free_trial",
+        "label_text": "Try for free",
+        "conditions": "if trial_available"
+      }
+    ],
+    "primary_cta_placement": "header_and_pricing_section"
+  },
+  "cta_ladder": [
+    {
+      "commitment_level": "low",
+      "cta_text": "Learn more",
+      "placement": "header"
+    },
+    {
+      "commitment_level": "medium",
+      "cta_text": "See pricing",
+      "placement": "pricing_section"
+    },
+    {
+      "commitment_level": "high",
+      "cta_text": "Get it now",
+      "placement": "primary_button"
+    }
+  ],
+  "search_behavior": {
+    "customer service agent": {
+      "result_count_expected": "dozens",
+      "zero_result_handling": "shows_suggestions"
+    },
+    "invoice processing": {
+      "result_count_expected": "dozens",
+      "zero_result_handling": "shows_suggestions"
+    },
+    "zbrqx": {
+      "result_count_expected": 0,
+      "zero_result_handling": "no_results_message"
+    }
+  },
+  "gaps_and_notes": [
+    "Strong emphasis on Microsoft integrations (Office 365, Teams, etc.)",
+    "Copilot extensions are a distinct product type",
+    "Publisher verification/badges are prominent"
+  ]
+}
